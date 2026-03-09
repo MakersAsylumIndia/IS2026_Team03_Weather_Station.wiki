@@ -4,4 +4,4 @@ On the first day , we learned about the soldering part ew made blinky batch  .We
 
 ![WhatsApp Image 2026-03-09 at 5 54 44 PM](https://github.com/user-attachments/assets/f95785c3-7087-46d3-abb5-8d20cb47cf81)
 
-![WhatsApp Image 2026-03-09 at 5 54 44 PM](https://github.com/user-attachments/assets/1b29cb44-5a16-4b70-99e0-b06151f61223)
+![WhatsApp Image 2026-03-09 at 5 54 57 PM](https://github.com/user-attachments/assets/dc52e12d-fccc-4dce-ae8c-cd393ce910a4)
