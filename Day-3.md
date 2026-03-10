@@ -1,0 +1,1 @@
+On day 3, we tested all the sensors and checked whether they were working properly with the code. We uploaded the code and observed the sensor outputs to make sure everything was functioning correctly. After confirming that the sensors were working, we created the circuit diagram of the whole setup to understand the connections clearly and to organize the project properly.
